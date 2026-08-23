@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>法事・回忌早見表｜四十九日・一周忌・三回忌はいつ？計算ツールつき</title>
+<meta name="description" content="命日を入力するだけで、初七日・四十九日・百箇日・一周忌〜五十回忌までの法要日を自動計算。没年別の回忌早見表と、四十九日・回忌の数え方ガイドも掲載しています。">
+<link rel="canonical" href="https://claudetarouggl-coder.github.io/houji-hayami/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="法事・回忌早見表">
+<meta property="og:title" content="法事・回忌早見表｜四十九日・一周忌・三回忌はいつ？計算ツールつき">
+<meta property="og:description" content="命日を入力するだけで、初七日・四十九日・百箇日・一周忌〜五十回忌までの法要日を自動計算。没年別の回忌早見表と、四十九日・回忌の数え方ガイドも掲載しています。">
+<meta property="og:url" content="https://claudetarouggl-coder.github.io/houji-hayami/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🙏</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"法事・回忌早見表","url":"https://claudetarouggl-coder.github.io/houji-hayami/"}</script>
+<style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:#332f3d;background:#f7f5f2;line-height:1.7}
+main{max-width:860px;margin:0 auto;padding:1rem}
+header.site{background:linear-gradient(135deg,#3c3350,#6b5a8f);padding:1.2rem 1rem .9rem;text-align:center}
+header.site a{color:#fff;text-decoration:none;font-weight:bold;font-size:1.05rem}
+h1{font-size:1.35rem;margin:.8rem 0 .3rem}
+h2{font-size:1.1rem;margin:1.6rem 0 .5rem;border-left:4px solid #6b5a8f;padding-left:.5rem}
+h3{font-size:.98rem;margin:1rem 0 .3rem}
+nav.bc{font-size:.8rem;color:#7d7689;margin:.5rem 0}
+nav.bc a{color:#5b4a7a}
+.cards,.feature,.faq,.note{background:#fff;border:1px solid #e6e1d8;border-radius:10px;padding:1rem;margin:.8rem 0}
+.calc input[type=date]{font-size:1.1rem;padding:.5rem;border:1px solid #cfc7dd;border-radius:8px;width:100%;max-width:260px;margin-top:.5rem}
+.tbl{overflow-x:auto;background:#fff;border:1px solid #e6e1d8;border-radius:10px;margin:.8rem 0}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:.5rem .6rem;text-align:left;border-bottom:1px solid #f0ece2}
+th{background:#efe9f5;font-weight:600}
+tr.hl{background:#f2edfa}
+tr.hl td:first-child{font-weight:bold;color:#5b4a7a}
+.faq dt{font-weight:600;margin-top:.6rem}.faq dd{margin-left:0;color:#5c5548}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+.links a{background:#fff;border:1px solid #e6e1d8;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;text-decoration:none;color:#5b4a7a}
+a{color:#5b4a7a}
+.goods li{margin:.35rem 0 .35rem 1.2em}
+.yearlist{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
+.yearlist a{background:#fff;border:1px solid #e6e1d8;border-radius:8px;padding:.35rem .7rem;font-size:.85rem;text-decoration:none;color:#332f3d;min-width:4.5em;text-align:center}
+footer{margin:2rem 0 1rem;color:#7d7689;font-size:.75rem;text-align:center;line-height:1.9}
+.note{font-size:.88rem;color:#5c5548}</style>
+</head>
+<body>
+<header class="site"><a href="./">法事・回忌早見表</a></header>
+<main>
+
+<h1>法事・回忌早見表</h1>
+
+<section class="feature calc">
+<p>命日を入力すると、初七日・四十九日・百箇日と、一周忌〜五十回忌までの法要日を自動計算します。</p>
+<input type="date" id="meibi" aria-label="命日">
+<div id="result"></div>
+</section>
+<h2>没年別 回忌早見表</h2>
+<p>命日の月日が分からない場合や、亡くなった年から大まかな年忌を確認したい場合は、以下の没年別ページをご覧ください。</p>
+<div class="yearlist"><a href="y2026/">2026年</a>
+<a href="y2025/">2025年</a>
+<a href="y2024/">2024年</a>
+<a href="y2023/">2023年</a>
+<a href="y2022/">2022年</a>
+<a href="y2021/">2021年</a>
+<a href="y2020/">2020年</a>
+<a href="y2019/">2019年</a>
+<a href="y2018/">2018年</a>
+<a href="y2017/">2017年</a>
+<a href="y2016/">2016年</a>
+<a href="y2015/">2015年</a>
+<a href="y2014/">2014年</a>
+<a href="y2013/">2013年</a>
+<a href="y2012/">2012年</a>
+<a href="y2011/">2011年</a>
+<a href="y2010/">2010年</a>
+<a href="y2009/">2009年</a>
+<a href="y2008/">2008年</a>
+<a href="y2007/">2007年</a>
+<a href="y2006/">2006年</a>
+<a href="y2005/">2005年</a>
+<a href="y2004/">2004年</a>
+<a href="y2003/">2003年</a>
+<a href="y2002/">2002年</a>
+<a href="y2001/">2001年</a>
+<a href="y2000/">2000年</a></div>
+<h2>あわせて読む</h2><div class="links">
+<a href="guide/shijukunichi/">四十九日の数え方・やること</a>
+<a href="guide/kaiki/">回忌の数え方・年忌一覧表</a>
+<a href="guide/osonae/">法事のお供え・香典マナー</a>
+<a href="./">命日から法要日を計算する</a></div>
+<section class="faq"><h2>よくある質問</h2><dl>
+<dt>四十九日はどう数えますか？</dt><dd>命日を1日目として数えた49日目です。詳しくは<a href="guide/shijukunichi/">四十九日の数え方・やること</a>をご覧ください。</dd>
+<dt>三回忌はなぜ2年後に行うのですか？</dt><dd>命日を1回目の忌日として数えるためです。詳しくは<a href="guide/kaiki/">回忌の数え方・年忌一覧表</a>で解説しています。</dd>
+<dt>法事の日取りは命日そのものでないといけませんか？</dt><dd>実務では、命日より前の直近の土日に前倒しして営む家庭が多いとされています。詳しい考え方は地域・宗派により異なるため、菩提寺・葬儀社にご確認ください。</dd>
+</dl></section>
+<footer>
+法要の数え方・呼び方・マナーは地域・宗派により異なります。正確には菩提寺・葬儀社にご確認ください。
+</footer>
+</main>
+<script>
+function pad2(n) { return String(n).padStart(2, "0"); }
+function parseYmd(s) {
+  const [y, m, d] = s.split("-").map(Number);
+  return { y, m, d };
+}
+function toUTCDate(y, m, d) { return new Date(Date.UTC(y, m - 1, d)); }
+function fmtYmd(dt) { return dt.getUTCFullYear() + "-" + pad2(dt.getUTCMonth() + 1) + "-" + pad2(dt.getUTCDate()); }
+function isLeap(y) { return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0; }
+
+// 命日を1日目として数えたN日目（命日 + (N-1)日）
+function addDaysCounted(dt, n) {
+  const r = new Date(dt.getTime());
+  r.setUTCDate(r.getUTCDate() + (n - 1));
+  return r;
+}
+
+// 満N年後の祥月命日。命日が2/29でN年後がうるう年でない場合は2/28に補正する
+function addYearsSameDate(dt, years) {
+  const y = dt.getUTCFullYear() + years, m = dt.getUTCMonth(), d = dt.getUTCDate();
+  if (m === 1 && d === 29 && !isLeap(y)) return toUTCDate(y, 3, 0); // 2月末日 = 3月0日
+  return new Date(Date.UTC(y, m, d));
+}
+
+// 忌日法要（命日を1日目として数える）
+const KIBINICHI = [
+  { key: "shonanoka", label: "初七日", days: 7 },
+  { key: "shijukunichi", label: "四十九日", days: 49 },
+  { key: "hyakkanichi", label: "百箇日", days: 100 },
+];
+// 年忌法要（回忌数 = 満years年 + 1）
+const NENKI = [
+  { key: "isshuki", label: "一周忌", kaiki: 2, years: 1 },
+  { key: "sankaiki", label: "三回忌", kaiki: 3, years: 2 },
+  { key: "nanakaiki", label: "七回忌", kaiki: 7, years: 6 },
+  { key: "jusankaiki", label: "十三回忌", kaiki: 13, years: 12 },
+  { key: "jushichikaiki", label: "十七回忌", kaiki: 17, years: 16 },
+  { key: "nijusankaiki", label: "二十三回忌", kaiki: 23, years: 22 },
+  { key: "nijushichikaiki", label: "二十七回忌", kaiki: 27, years: 26 },
+  { key: "sanjusankaiki", label: "三十三回忌", kaiki: 33, years: 32 },
+  { key: "gojukkaiki", label: "五十回忌", kaiki: 50, years: 49 },
+];
+
+function calcKibinichi(deathYmd) {
+  const { y, m, d } = parseYmd(deathYmd);
+  const base = toUTCDate(y, m, d);
+  return KIBINICHI.map(k => Object.assign({}, k, { date: fmtYmd(addDaysCounted(base, k.days)) }));
+}
+function calcNenki(deathYmd) {
+  const { y, m, d } = parseYmd(deathYmd);
+  const base = toUTCDate(y, m, d);
+  return NENKI.map(n => Object.assign({}, n, { date: fmtYmd(addYearsSameDate(base, n.years)) }));
+}
+
+var WDAYS=["日","月","火","水","木","金","土"];
+function wdayOfYmd(s){var p=s.split("-").map(Number);return new Date(Date.UTC(p[0],p[1]-1,p[2])).getUTCDay();}
+function fmtDisp(s){var p=s.split("-").map(Number);return p[0]+"年"+p[1]+"月"+p[2]+"日("+WDAYS[wdayOfYmd(s)]+")";}
+function renderCalc(){
+  var v=document.getElementById("meibi").value;
+  var out=document.getElementById("result");
+  if(!v){out.innerHTML="";return;}
+  var kibi=calcKibinichi(v), nenki=calcNenki(v);
+  var rows=kibi.map(function(k){return "<tr><td>"+k.label+"</td><td>"+fmtDisp(k.date)+"</td></tr>";}).join("")
+    + nenki.map(function(n){return "<tr><td>"+n.label+"（満"+n.years+"年）</td><td>"+fmtDisp(n.date)+"</td></tr>";}).join("");
+  out.innerHTML='<div class="tbl"><table><thead><tr><th>法要</th><th>日付</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+document.getElementById("meibi").addEventListener("input",renderCalc);
+</script>
+</body>
+</html>
