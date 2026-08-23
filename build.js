@@ -9,7 +9,7 @@ const { KIBINICHI, NENKI, calcKibinichi, calcNenki } = require("./lib/houji");
 const { OSONAE_GOODS } = require("./lib/affiliates");
 
 const BASE = "https://claudetarouggl-coder.github.io/houji-hayami/";
-const GA_ID = ""; // 未取得。値が入ったら再ビルドで自動的にgtagが出力される
+const GA_ID = "G-663BN1NYLJ";
 const OUT = path.join(__dirname, "docs");
 
 const jstNow = new Date(Date.now() + 540 * 60000);
